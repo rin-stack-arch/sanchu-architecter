@@ -1,0 +1,68 @@
+<!--
+  ================================================================
+  Contact Form 7 「エントリーフォーム」 フォームタグ
+  ================================================================
+  WordPress管理画面 →「お問い合わせ」→「新規追加」でフォームを作成し、
+  「フォーム」タブに下記をそのまま貼り付けてください。
+  保存後に表示されるフォームID（数値）を、
+  functions.php の YMC_RECRUIT_CF7_ID もしくは
+  page-recruit.php 冒頭の $cf7_id に設定します。
+
+  ※ ファイル添付（履歴書・職務履歴書）を使う場合は、
+     Contact Form 7 のファイルサイズ上限・許可拡張子にご注意ください。
+  ================================================================
+-->
+
+<div class="ymc-field">
+  <span class="ymc-label">希望職種 <span class="ymc-badge ymc-badge--req">必須</span></span>
+  <span class="ymc-radio">[radio your-shokushu use_label_element default:1 "土木現場作業員" "通信線路作業員" "現場監督"]</span>
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-name">お名前 <span class="ymc-badge ymc-badge--req">必須</span></label>
+  [text* your-name id:ymc-name placeholder "山忠　太郎"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-kana">フリガナ <span class="ymc-badge ymc-badge--req">必須</span></label>
+  [text* your-kana id:ymc-kana placeholder "ヤマチュウ　タロウ"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-birth">生年月日 <span class="ymc-badge ymc-badge--req">必須</span></label>
+  [text* your-birth id:ymc-birth placeholder "2000年01月01日"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-address">住所 <span class="ymc-badge ymc-badge--req">必須</span></label>
+  [text* your-address id:ymc-address placeholder "和歌山県紀の川市貴志川町丸栖1273"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-email">メールアドレス <span class="ymc-badge ymc-badge--opt">任意</span></label>
+  [email your-email id:ymc-email placeholder "example@yamachu-k.co.jp"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-tel">電話番号 <span class="ymc-badge ymc-badge--req">必須</span></label>
+  [tel* your-tel id:ymc-tel placeholder "000-123-4567"]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-resume">履歴書 <span class="ymc-badge ymc-badge--opt">任意</span></label>
+  [file your-resume id:ymc-resume limit:10mb filetypes:pdf|doc|docx|jpg|jpeg|png]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-cv">職務履歴書 <span class="ymc-badge ymc-badge--opt">任意</span></label>
+  [file your-cv id:ymc-cv limit:10mb filetypes:pdf|doc|docx|jpg|jpeg|png]
+</div>
+
+<div class="ymc-field">
+  <label class="ymc-label" for="ymc-message">聞きたいこと <span class="ymc-badge ymc-badge--opt">任意</span></label>
+  [textarea your-message id:ymc-message placeholder "質問等ございましたら、こちらに記載ください"]
+</div>
+
+<div class="ymc-field ymc-submit">
+  [submit "エントリーする"]
+</div>
